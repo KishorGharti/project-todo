@@ -21,13 +21,13 @@ export const loginController = async (req, res, next) => {
     }
 
     const token = jwt.sign(
-{ userId: user._id },   // userId vaneko variable ho and user._id vaneko object id or unique id database ley deko
+{ userId: user._id },   
   process.env.JWT_SECRET,      // secret
-  { expiresIn: '1h' }     // expiry
+  { expiresIn: '1h' }     
 );
 
 res.cookie('token', token, {
-  httpOnly: true,  //cannot be accessed by frontend JS (security)
+  httpOnly: true, 
   maxAge: 60 * 60 * 1000 // 1 hour
 });
 

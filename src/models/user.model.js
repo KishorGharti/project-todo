@@ -16,4 +16,4 @@ const userSchema = new mongoose.Schema({
   }
 }, { timestamps: true }); 
 
-export default mongoose.model('User', userSchema);// yo line ley collection name user rakh using userschema vaneko ho
+export default mongoose.model('User', userSchema);

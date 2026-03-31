@@ -7,8 +7,7 @@ import { errorMiddleware } from '../middlewares/error.middleware.js';
 
 export const registerController = async (req, res, next) => {
   try {
-    const { name, email, password } = req.body;//yo line ley postman baata leko data vitra vako varriable name email password maa store garxa tespaxi balla muni create user maa gayera naya create banxa
-
+    const { name, email, password } = req.body;
     if (!validator.isEmail(email)){
     throw new ApiError(401,"Email is invalid")
     }

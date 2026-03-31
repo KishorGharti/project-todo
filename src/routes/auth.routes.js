@@ -10,7 +10,7 @@ import { deleteTodo } from '../controllers/todo.controller.js';
 import { ApiError } from '../utils/api.errors.js';
 
 const router = express.Router();
-router.get('/dashboard', authMiddleware, dashboardController); //yo kasari use hunxa vanda authmiddleware maa verify hunxa user use of token then balla dashboard khulxxa
+router.get('/dashboard', authMiddleware, dashboardController);
 router.get('/todo', authMiddleware, getTodo);
 
 router.post('/addTodo', authMiddleware, addTodo);

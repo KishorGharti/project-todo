@@ -1,4 +1,4 @@
-import Todo from '../models/todo.model.js'; // Model name capitalized
+import Todo from '../models/todo.model.js'; 
 import { ApiError } from '../utils/api.errors.js';
 import { errorMiddleware } from '../middlewares/error.middleware.js';
 
@@ -9,7 +9,7 @@ export const addTodo = async (req, res, next) => {
   try {
     const { title, description } = req.body;
 
-    // req.user is set by authMiddleware
+    
     const newTodo = new Todo({
       title,
       description,
@@ -38,7 +38,7 @@ export const getTodo = async (req, res, next) => {
 //Update Todo
 export const updateTodo = async (req, res, next) => {
   try {
-    const { todoId } = req.params;//req.params ley id linxa url baata
+    const { todoId } = req.params;
     const todo = await Todo.findById(todoId);
     if (!todo)  throw new ApiError(401,"Todo not found")
 
