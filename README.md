@@ -39,6 +39,6 @@ JWT Authentication
 This project does not include a frontend
 Protected routes require a valid authentication token
 .env and node_modules are ignored using .gitignore
-👨‍💻 Author
 
+👨‍💻 Author
 Kishor Gharti
